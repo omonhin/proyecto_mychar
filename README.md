@@ -69,3 +69,9 @@ python test_mychar.py
 | `*.db` | Ignorado | Puede tratarse de bases de datos locales o temporales. |
 | `.env` | Ignorado | Puede contener variables de entorno, claves o credenciales privadas. |
 | `secrets.env` | Ignorado | Puede contener secretos o tokens, por lo que no debe subirse al repositorio. |
+
+---
+
+## Firma de commits
+
+Como medida adicional de integridad, este repositorio utiliza commits firmados con GPG. De esta forma, GitHub puede verificar que los cambios han sido realizados por el autor legítimo y no por otra persona que haya configurado manualmente el mismo nombre o correo en Git.
