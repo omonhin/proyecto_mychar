@@ -52,6 +52,12 @@ python test_mychar.py
 |---|---|---|
 | 1.0 | 05/05/2026 | Commit inicial del proyecto con los archivos `mychar.py` y `test_mychar.py`. |
 | 1.1 | 05/05/2026 | Creación del fichero `README.md` y configuración del fichero `.gitignore`. |
+| 1.2 | 06/05/2026 | Introducción de firma de commits |
+| 1.3 | 07/05/2026 | Añadido workflow de Gitleaks en GitHub Actions |
+| 1.4 | 07/05/2026 | Retoques finales de `README.md` |
+
+
+
 
 ---
 
